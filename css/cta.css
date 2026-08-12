@@ -1,0 +1,33 @@
+.cta {
+  padding-block: var(--space-2xl);
+  border-top: 1px solid var(--border);
+  position: relative;
+  overflow: hidden;
+}
+
+.cta::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse 60% 100% at 50% 50%, rgba(37, 99, 235, 0.18), transparent 70%);
+  pointer-events: none;
+}
+
+.cta__inner {
+  position: relative;
+  text-align: center;
+  max-width: 640px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.cta__inner h2 {
+  font-size: var(--fs-h1);
+  margin-bottom: var(--space-sm);
+}
+
+.cta__inner p {
+  font-size: var(--fs-body-lg);
+  margin-bottom: var(--space-lg);
+}

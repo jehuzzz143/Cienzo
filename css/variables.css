@@ -1,0 +1,57 @@
+:root {
+  /* ===== Color System ===== */
+  --bg-primary: #061633;
+  --bg-secondary: #0A1F44;
+  --blue: #1D4ED8;
+  --blue-electric: #2563EB;
+  --cyan: #38BDF8;
+  --purple: #8B5CF6;
+  --white: #F8FAFC;
+  --muted: #94A3B8;
+  --border: rgba(255, 255, 255, 0.10);
+  --border-strong: rgba(255, 255, 255, 0.18);
+
+  --surface-1: rgba(255, 255, 255, 0.03);
+  --surface-2: rgba(255, 255, 255, 0.05);
+  --surface-hover: rgba(255, 255, 255, 0.07);
+
+  /* ===== Typography ===== */
+  --font-display: 'Space Grotesk', 'Inter', system-ui, sans-serif;
+  --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+
+  --fs-hero: clamp(2.75rem, 5.5vw + 1rem, 5.25rem);
+  --fs-h1: clamp(2.25rem, 3.5vw + 1rem, 3.5rem);
+  --fs-h2: clamp(1.75rem, 2.2vw + 1rem, 2.5rem);
+  --fs-h3: clamp(1.25rem, 1vw + 1rem, 1.5rem);
+  --fs-body-lg: clamp(1.05rem, 0.4vw + 1rem, 1.25rem);
+  --fs-body: 1rem;
+  --fs-small: 0.875rem;
+  --fs-label: 0.75rem;
+
+  /* ===== Spacing ===== */
+  --space-xs: 0.5rem;
+  --space-sm: 1rem;
+  --space-md: 1.5rem;
+  --space-lg: 2.5rem;
+  --space-xl: 4rem;
+  --space-2xl: 6rem;
+  --space-3xl: 9rem;
+
+  /* ===== Layout ===== */
+  --container-max: 1280px;
+  --container-pad: clamp(1.25rem, 4vw, 3rem);
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+
+  /* ===== Motion ===== */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-fast: 0.2s;
+  --dur-med: 0.4s;
+  --dur-slow: 0.8s;
+
+  /* ===== Z-index ===== */
+  --z-nav: 100;
+  --z-overlay: 200;
+}

@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cienzo — Web Development & Digital Solutions</title>
+  <meta name="description" content="Professional web development services, modern websites, and custom digital solutions for businesses and organizations. Built by a software engineer." />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Cienzo — Web Development & Digital Solutions" />
+  <meta property="og:description" content="Websites engineered to work. Designed to stand out. Professional web development and custom digital solutions." />
+  <meta property="og:image" content="/assets/logo.png" />
+  <meta property="og:url" content="https://cienzo.dev/" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Cienzo — Web Development & Digital Solutions" />
+  <meta name="twitter:description" content="Websites engineered to work. Designed to stand out." />
+  <meta name="twitter:image" content="/assets/logo.png" />
+
+  <link rel="canonical" href="https://cienzo.dev/" />
+  <link rel="icon" type="image/png" href="/assets/logo.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/reset.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/nav.css" />
+  <link rel="stylesheet" href="css/hero.css" />
+  <link rel="stylesheet" href="css/services.css" />
+  <link rel="stylesheet" href="css/portfolio.css" />
+  <link rel="stylesheet" href="css/process.css" />
+  <link rel="stylesheet" href="css/pricing.css" />
+  <link rel="stylesheet" href="css/about.css" />
+  <link rel="stylesheet" href="css/cta.css" />
+  <link rel="stylesheet" href="css/contact.css" />
+  <link rel="stylesheet" href="css/footer.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ NAVIGATION ============ -->
+  <header class="site-nav" id="site-nav">
+    <div class="nav-inner container">
+      <a href="#top" class="nav-brand" aria-label="Cienzo — home">
+        <img src="assets/logo.png" alt="Cienzo logo" class="nav-brand__mark" width="36" height="36" />
+        <span class="nav-brand__text">Cienzo</span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Primary">
+        <a href="#work">Work</a>
+        <a href="#services">Services</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#contact" class="btn btn--primary btn--small magnetic">Start a Project</a>
+        <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="top">
+      <div class="hero__bg" aria-hidden="true">
+        <div class="hero__grid"></div>
+        <div class="hero__glow hero__glow--1"></div>
+        <div class="hero__glow hero__glow--2"></div>
+      </div>
+
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <p class="eyebrow reveal">
+            <span class="status-dot" aria-hidden="true"></span>
+            Currently accepting new projects
+          </p>
+
+          <h1 class="hero__headline reveal">
+            Websites engineered to work.<br />
+            <span class="text-gradient">Designed to stand out.</span>
+          </h1>
+
+          <p class="hero__subtext reveal">
+            I build modern websites and digital experiences for businesses that want more than
+            just an online presence — a balance of engineering, design, performance, and business thinking.
+          </p>
+
+          <div class="hero__actions reveal">
+            <a href="#contact" class="btn btn--primary magnetic">Start a Project</a>
+            <a href="#work" class="btn btn--ghost magnetic">View My Work</a>
+          </div>
+
+          <dl class="hero__stats reveal">
+            <div class="hero__stat">
+              <dt>Focus</dt>
+              <dd>Websites &amp; web apps</dd>
+            </div>
+            <div class="hero__stat">
+              <dt>Approach</dt>
+              <dd>Engineering-led design</dd>
+            </div>
+            <div class="hero__stat">
+              <dt>Availability</dt>
+              <dd>Open for freelance work</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero__visual" aria-hidden="true">
+          <canvas id="logo-canvas" class="logo-canvas"></canvas>
+        </div>
+      </div>
+
+      <div class="hero__scroll-cue" aria-hidden="true">
+        <span>Scroll</span>
+        <div class="hero__scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- ============ SERVICES ============ -->
+    <section class="services" id="services">
+      <div class="container">
+        <p class="section-label reveal">What I Do</p>
+        <h2 class="section-heading reveal">Services built around real business needs.</h2>
+
+        <div class="services__grid">
+          <article class="service-card reveal">
+            <span class="service-card__index">01</span>
+            <h3>Website Development</h3>
+            <p>Modern responsive websites built for businesses, professionals, and organizations.</p>
+          </article>
+
+          <article class="service-card reveal">
+            <span class="service-card__index">02</span>
+            <h3>Landing Pages</h3>
+            <p>High-converting landing pages for products, services, campaigns, and businesses.</p>
+          </article>
+
+          <article class="service-card reveal">
+            <span class="service-card__index">03</span>
+            <h3>Business Websites</h3>
+            <p>Professional multi-page websites designed around your brand and goals.</p>
+          </article>
+
+          <article class="service-card reveal">
+            <span class="service-card__index">04</span>
+            <h3>Web Applications</h3>
+            <p>Interactive web applications with real functionality — workflows, authentication, databases, APIs, dashboards.</p>
+          </article>
+
+          <article class="service-card reveal">
+            <span class="service-card__index">05</span>
+            <h3>Website Redesign</h3>
+            <p>Modernize an existing website with better UX, performance, responsiveness, and visual design.</p>
+          </article>
+
+          <article class="service-card reveal">
+            <span class="service-card__index">06</span>
+            <h3>Custom Solutions</h3>
+            <p>Custom digital solutions engineered around your specific business requirements.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PORTFOLIO ============ -->
+    <section class="portfolio" id="work">
+      <div class="container">
+        <p class="section-label reveal">Selected Work</p>
+        <h2 class="section-heading reveal">Projects that prove it, not just claim it.</h2>
+        <p class="section-note reveal">
+          Sample case studies shown below.
+        </p>
+      </div>
+
+      <!-- ===== Landing Pages ===== -->
+      <div class="work-category reveal" data-carousel-group>
+        <div class="container work-category__head">
+          <h3 class="work-category__title">Landing Pages</h3>
+          <div class="carousel-nav">
+            <span class="carousel-counter"><span data-current>01</span> / <span data-total>04</span></span>
+            <button type="button" class="carousel-btn" data-prev aria-label="Previous project in Landing Pages">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M15 6l-6 6 6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <button type="button" class="carousel-btn" data-next aria-label="Next project in Landing Pages">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="carousel" data-carousel tabindex="0" role="region" aria-roledescription="carousel" aria-label="Landing Pages projects">
+          <div class="carousel__track" data-track>
+            <article class="project-slide" data-slide>
+              <div class="container project__inner">
+                <div class="project__media height-100">
+                  <div class="project__frame height-100" data-tilt>
+                    <div class="project__browser-bar"><span></span><span></span><span></span></div>
+                    <img class="project__shot project__shot--native height-100" src="assets/images/SimonEmma.png" alt="Screenshot of the Simon & Emma wedding website homepage with live countdown" loading="lazy" width="3344" height="1722" />
+                  </div>
+                </div>
+                <div class="project__body">
+                  <h4 class="project__title">Simon &amp; Emma</h4>
+                  <p class="project__type">Wedding Website + RSVP System</p>
+                  <p class="project__desc">A custom wedding website for Simon &amp; Emma, with a live countdown, RSVP collection, and dedicated pages for their story, venue, and photos.</p>
+                  <p class="project__tech"><strong>Technology:</strong> HTML · CSS · JavaScript · Supabase</p>
+                  <ul class="project__features">
+                    <li>Responsive design</li>
+                    <li>Live countdown</li>
+                    <li>RSVP system</li>
+                    <li>Story &amp; venue pages</li>
+                  </ul>
+                  <a href="https://simon-emma.vercel.app/" class="btn btn--outline magnetic" target="_blank" rel="noopener noreferrer">View Project</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-slide" data-slide>
+              <div class="container project__inner">
+                <div class="project__media height-100">
+                  <div class="project__frame height-100" data-tilt>
+                    <div class="project__browser-bar"><span></span><span></span><span></span></div>
+                    <img class="project__shot project__shot--native height-100" src="assets/images/VinceAlize.png" alt="Screenshot of the Vince Alize wedding website" loading="lazy" width="3344" height="1722" />
+                  </div>
+                </div>
+                <div class="project__body">
+                  <h4 class="project__title">Vince &amp; Aliza</h4>
+                  <p class="project__type">Wedding Website + RSVP System</p>
+                  <p class="project__desc">A custom wedding website for Vince &amp; Aliza, with a live countdown, RSVP collection, and dedicated pages for their story, venue, and photos.</p>
+                  <p class="project__tech"><strong>Technology:</strong> HTML · CSS · JavaScript · Google Apps Script · Google Sheets</p>
+                  <ul class="project__features">
+                    <li>Responsive design</li>
+                    <li>Live countdown</li>
+                    <li>RSVP system</li>
+                    <li>Story &amp; venue pages</li>
+                  </ul>
+                  <a href="https://vince-aliza.vercel.app/" class="btn btn--outline magnetic" target="_blank" rel="noopener noreferrer">View Project</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-slide" data-slide>
+              <div class="container project__inner">
+                <div class="project__media height-100">
+                  <div class="project__frame height-100" data-tilt>
+                    <div class="project__browser-bar"><span></span><span></span><span></span></div>
+                    <img class="project__shot project__shot--native height-100" src="assets/images/VAPortfolio.png" alt="Screenshot of the VA Portfolio website" loading="lazy" width="3344" height="1722" />
+                  </div>
+                </div>
+                <div class="project__body">
+                  <h4 class="project__title">VA Portfolio</h4>
+                  <p class="project__type">Personal Portfolio</p>
+                  <p class="project__desc">A modern, responsive portfolio website to showcase my work and skills as a web developer.</p>
+                  <p class="project__tech"><strong>Technology:</strong> HTML · CSS · JavaScript · React</p>
+                  <ul class="project__features">
+                    <li>Responsive design</li>
+                    <li>Service Highlights</li>
+                    <li>Testimonials</li>
+                    <li>Appointment CTA</li>
+                    <li>Interactive Animations</li>
+                  </ul>
+                  <a href="https://joyce-portfolio-eta.vercel.app/" class="btn btn--outline magnetic" target="_blank" rel="noopener noreferrer">View Project</a>
+                </div>
+              </div>
+            </article>
+
+            
+          </div>
+        </div>
+
+        <div class="carousel__dots container" data-dots></div>
+      </div>
+
+      <!-- ===== POC Projects ===== -->
+      <div class="work-category reveal" data-carousel-group>
+        <div class="container work-category__head">
+          <h3 class="work-category__title">POC Projects</h3>
+          <div class="carousel-nav">
+            <span class="carousel-counter"><span data-current>01</span> / <span data-total>02</span></span>
+            <button type="button" class="carousel-btn" data-prev aria-label="Previous project in POC Projects">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M15 6l-6 6 6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <button type="button" class="carousel-btn" data-next aria-label="Next project in POC Projects">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="carousel" data-carousel tabindex="0" role="region" aria-roledescription="carousel" aria-label="POC Projects">
+          <div class="carousel__track" data-track>
+            <article class="project-slide" data-slide>
+              <div class="container project__inner">
+                <div class="project__media height-100">
+                  <div class="project__frame height-100" data-tilt>
+                    <div class="project__browser-bar"><span></span><span></span><span></span></div>
+                    
+                    <img class="project__shot height-100 project__shot--native height-100" src="assets/images/Convener.png" alt="Screenshot of the Convener website" loading="lazy" width="3344" height="1722" />
+                  </div>
+                </div>
+                <div class="project__body">
+                  <h4 class="project__title">Convener</h4>
+                  <p class="project__type">Event Seating arrangement organizer</p>
+                  <p class="project__desc">A fully working prototype for organizing event seating arrangements. Replacing manual process of checking which table each guest is assigned to.</p>
+                  <p class="project__tech"><strong>Technology:</strong> Supabase · React + Vite · PostgreSQL</p>
+                  <ul class="project__features">
+                    <li>Seating Arrangement Diagram</li>
+                    <li>Unique Event Link</li>
+                    <li>QR Generation</li>
+                    <li>Guest List Management</li>
+                    <li>Table Overview Arrangement</li>
+                  </ul>
+                  <a href="https://convener-rho.vercel.app/" class="btn btn--outline magnetic">View Project</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-slide" data-slide>
+              <div class="container project__inner">
+                <div class="project__media height-100">
+                  <div class="project__frame height-100" data-tilt>
+                    <div class="project__browser-bar"><span></span><span></span><span></span></div>
+                     <img class="project__shot height-100 project__shot--native height-100" src="assets/images/CourtHub.png" alt="Screenshot of the Court Hub website" loading="lazy" width="3344" height="1722" />
+                  </div>
+                </div>
+                <div class="project__body">
+                  <h4 class="project__title">Court Hub</h4>
+                  <p class="project__type">Court Reservation System</p>
+                  <p class="project__desc">A web application that allow establishment to have there sport facilities to have a booking system. allowing users to reserve and manage court bookings.</p>
+                  <p class="project__tech"><strong>Technology:</strong> Supabase · React + Vite · TypeScript</p>
+                  <ul class="project__features">
+                    <li>Court Calendar View</li>
+                    <li>Booking Reservation Flow</li>
+                    <li>Facility Registration</li>
+                    <li>Unique Court Link for booking</li>
+                  </ul>
+                  <a href="https://court-hub-beryl.vercel.app/" class="btn btn--outline magnetic">View Project</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="carousel__dots container" data-dots></div>
+      </div>
+
+      <!-- ===== Ecommerce ===== -->
+      <div class="work-category reveal" data-carousel-group>
+        <div class="container work-category__head">
+          <h3 class="work-category__title">Ecommerce</h3>
+          <div class="carousel-nav">
+            <span class="carousel-counter"><span data-current>01</span> / <span data-total>02</span></span>
+            <button type="button" class="carousel-btn" data-prev aria-label="Previous project in Ecommerce">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M15 6l-6 6 6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <button type="button" class="carousel-btn" data-next aria-label="Next project in Ecommerce">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="carousel" data-carousel tabindex="0" role="region" aria-roledescription="carousel" aria-label="Ecommerce projects">
+          <div class="carousel__track" data-track>
+            <article class="project-slide" data-slide>
+              <div class="container project__inner">
+                <div class="project__media height-100">
+                  <div class="project__frame height-100" data-tilt>
+                    <div class="project__browser-bar"><span></span><span></span><span></span></div>
+                    <img class="project__shot height-100 project__shot--native height-100" src="assets/images/sneakndrip.png" alt="Screenshot of the Modern Apparel Co. storefront" loading="lazy" width="3344" height="1722" />
+                  </div>
+                </div>
+                <div class="project__body">
+                  <h4 class="project__title">Sneak N' Drip</h4>
+                  <p class="project__type">Ecommerce</p>
+                  <p class="project__desc">A Shoe storefront with product filtering, cart, and checkout built for a growing shoe reseller brand.</p>
+                  <p class="project__tech"><strong>Technology:</strong> Typescript · Cloudinary · Neon · Railway · PostreSQL · Express 5</p>
+                  <ul class="project__features">
+                    <li>Product filtering</li>
+                    <li>Cart &amp; checkout</li>
+                    <li>Stripe payments</li>
+                    <li>Order history</li>
+                  </ul>
+                  <a href="https://sneak-and-drip-web.vercel.app/" class="btn btn--outline magnetic">View Project</a>
+                </div>
+              </div>
+            </article>
+
+            
+          </div>
+        </div>
+
+        <div class="carousel__dots container" data-dots></div>
+      </div>
+    </section>
+
+    <!-- ============ PROCESS ============ -->
+    <section class="process" id="process">
+      <div class="container">
+        <p class="section-label reveal">How It Works</p>
+        <h2 class="section-heading reveal">A process built for clarity, not surprises.</h2>
+
+        <ol class="process__timeline">
+          <li class="process__step reveal">
+            <span class="process__num">01</span>
+            <h3>Discover</h3>
+            <p>Understand the business, audience, goals, and requirements.</p>
+          </li>
+          <li class="process__step reveal">
+            <span class="process__num">02</span>
+            <h3>Plan</h3>
+            <p>Define structure, functionality, technology, and project scope.</p>
+          </li>
+          <li class="process__step reveal">
+            <span class="process__num">03</span>
+            <h3>Design</h3>
+            <p>Create the visual direction and user experience.</p>
+          </li>
+          <li class="process__step reveal">
+            <span class="process__num">04</span>
+            <h3>Develop</h3>
+            <p>Build the website using modern development practices.</p>
+          </li>
+          <li class="process__step reveal">
+            <span class="process__num">05</span>
+            <h3>Test</h3>
+            <p>Check responsiveness, functionality, performance, and usability.</p>
+          </li>
+          <li class="process__step reveal">
+            <span class="process__num">06</span>
+            <h3>Launch</h3>
+            <p>Deploy the website and hand over the finished product.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ PRICING ============ -->
+    <section class="pricing" id="pricing">
+      <div class="container">
+        <p class="section-label reveal">Pricing</p>
+        <h2 class="section-heading reveal">Transparent starting prices. Every project scoped individually.</h2>
+
+        <div class="pricing__grid">
+          <article class="pricing-card reveal">
+            <h3>Starter Website</h3>
+            <p class="pricing-card__price">Starting at <strong>₱5,000</strong></p>
+            <p class="pricing-card__best">Best for personal sites, simple landing pages, small businesses.</p>
+            <ul class="pricing-card__features">
+              <li>1 page</li>
+              <li>Responsive design</li>
+              <li>Custom styling</li>
+              <li>Contact / CTA section</li>
+              <li>Basic SEO setup</li>
+              <li>Deployment assistance</li>
+            </ul>
+            <a href="#contact" class="btn btn--outline magnetic">Request a Quote</a>
+          </article>
+
+          <article class="pricing-card pricing-card--featured reveal">
+            <span class="pricing-card__badge">Most Common</span>
+            <h3>Business Website</h3>
+            <p class="pricing-card__price">Starting at <strong>₱15,000</strong></p>
+            <p class="pricing-card__best">Best for small businesses, professional services, organizations.</p>
+            <ul class="pricing-card__features">
+              <li>Up to 5 pages</li>
+              <li>Responsive design</li>
+              <li>Custom UI</li>
+              <li>Contact forms</li>
+              <li>Basic integrations</li>
+              <li>SEO foundations</li>
+              <li>Deployment</li>
+            </ul>
+            <a href="#contact" class="btn btn--primary magnetic">Request a Quote</a>
+          </article>
+
+          <article class="pricing-card reveal">
+            <h3>Custom Web Application</h3>
+            <p class="pricing-card__price">Starting at <strong>₱30,000</strong></p>
+            <p class="pricing-card__best">For projects requiring custom functionality.</p>
+            <ul class="pricing-card__features">
+              <li>Authentication</li>
+              <li>Dashboards</li>
+              <li>Databases &amp; APIs</li>
+              <li>Admin panels</li>
+              <li>Booking / RSVP systems</li>
+              <li>Custom business workflows</li>
+            </ul>
+            <p class="pricing-card__note">Final pricing depends on project scope and functionality.</p>
+            <a href="#contact" class="btn btn--outline magnetic">Request a Quote</a>
+          </article>
+        </div>
+
+        <div class="pricing__extra reveal">
+          <div class="pricing__extra-row">
+            <h4>Additional Standard Page</h4>
+            <p class="pricing__extra-price">Starting at ₱1,500/page</p>
+          </div>
+          <p class="pricing__extra-note">
+            Not all pages are created equal. Pages with custom functionality, complex integrations,
+            dashboards, authentication, or advanced interactions are quoted separately.
+          </p>
+        </div>
+
+        <div class="pricing__cta reveal">
+          <p>Not sure which option fits your project?</p>
+          <div class="pricing__cta-actions">
+            <a href="#contact" class="btn btn--primary magnetic">Let's Talk About Your Project</a>
+            <a href="#contact" class="btn btn--ghost magnetic">Request a Quote</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="about" id="about">
+      <div class="container about__inner">
+        <div class="about__text">
+          <p class="section-label reveal">About</p>
+          <h2 class="section-heading reveal">A software engineer who also designs.</h2>
+          <p class="about__lead reveal">
+            I'm a software engineer who enjoys building things that are both technically solid
+            and visually engaging. Web development is only part of the job — the rest is
+            understanding what a business actually needs and building toward that.
+          </p>
+          <p class="reveal">
+            My background spans frontend and backend development, APIs, databases, cloud
+            infrastructure, and business-process automation. That means a project doesn't stop
+            at "it looks good" — it has to work, scale, and hold up under real use.
+          </p>
+
+          <div class="about__stack reveal">
+            <p class="section-label">Technical Stack</p>
+            <ul class="stack-list">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+              <li>TypeScript</li>
+              <li>React</li>
+              <li>Node.js</li>
+              <li>OutSystems</li>
+              <li>SQL</li>
+              <li>PostgreSQL</li>
+              <li>Supabase</li>
+              <li>AWS</li>
+              <li>Git</li>
+              <li>REST APIs</li>
+              <li>Automation</li>
+              <li>AI-assisted development</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ AVAILABILITY CTA ============ -->
+    <section class="cta" id="availability">
+      <div class="container cta__inner reveal">
+        <span class="status-dot status-dot--lg" aria-hidden="true"></span>
+        <h2>Open for New Projects</h2>
+        <p>
+          Have an idea, a business website that needs an upgrade, or a custom web solution
+          in mind? Let's build it.
+        </p>
+        <a href="#contact" class="btn btn--primary btn--large magnetic">Start a Conversation</a>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="contact" id="contact">
+      <div class="container contact__inner">
+        <div class="contact__intro">
+          <p class="section-label reveal">Contact</p>
+          <h2 class="section-heading reveal">Have a project in mind?</h2>
+          <p class="reveal">
+            Tell me what you're building, what problem you're trying to solve, and what
+            you need help with.
+          </p>
+
+          <ul class="contact__alt reveal">
+            <li><span>Email</span><a href="mailto:hello@cienzo.dev">hello@cienzo.dev</a></li>
+            <li><span>Response time</span><span>Within 1–2 business days</span></li>
+          </ul>
+        </div>
+
+        <form class="contact__form reveal" id="contact-form" novalidate>
+          <div class="form-row">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" autocomplete="name" required />
+          </div>
+
+          <div class="form-row">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" autocomplete="email" required />
+          </div>
+
+          <div class="form-row">
+            <label for="project-type">Project type</label>
+            <select id="project-type" name="project-type" required>
+              <option value="" disabled selected>Select a project type</option>
+              <option value="starter">Starter Website</option>
+              <option value="business">Business Website</option>
+              <option value="webapp">Custom Web Application</option>
+              <option value="redesign">Website Redesign</option>
+              <option value="other">Something else</option>
+            </select>
+          </div>
+
+          <div class="form-row">
+            <label for="budget">Budget</label>
+            <select id="budget" name="budget">
+              <option value="" disabled selected>Select a range</option>
+              <option value="under-500">Under ₱5,000</option>
+              <option value="500-1000">₱5,000 – ₱10,000</option>
+              <option value="1000-3000">₱10,000 – ₱30,000</option>
+              <option value="3000+">₱30,000+</option>
+              <option value="not-sure">Not sure yet</option>
+            </select>
+          </div>
+
+          <div class="form-row form-row--full">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn--primary magnetic form-submit">Send Project Inquiry</button>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div class="site-footer__brand">
+        <a href="#top" class="nav-brand" aria-label="Cienzo — home">
+          <img src="assets/logo.png" alt="Cienzo logo" class="nav-brand__mark" width="28" height="28" />
+          <span class="nav-brand__text">Cienzo</span>
+        </a>
+        <p>Web Development &amp; Digital Solutions</p>
+      </div>
+
+      <nav class="site-footer__links" aria-label="Footer">
+        <a href="#work">Work</a>
+        <a href="#services">Services</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="site-footer__social">
+        <a href="https://github.com/jehuzzz143" aria-label="GitHub">GitHub</a>
+        <a href="https://www.linkedin.com/in/jehu1112/" aria-label="LinkedIn">LinkedIn</a>
+        <a href="#" aria-label="X / Twitter">X</a>
+      </div>
+    </div>
+
+    <div class="container site-footer__bottom">
+      <p>&copy; 2026 Cienzo. Built with code and curiosity.</p>
+    </div>
+  </footer>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
